@@ -1,0 +1,1 @@
+Der Rezeptmanager (engl. recipe manager) soll es Patienten und Betreuern vereinfachen Überblick über Verschreibungen und Medikamente zu behalten. Dazu kann ein Betreuer mehrere Patienten betreuen. Betreuer können selbst natürlich auf Patienten sein. Die Betreung wird in sogenannten "Domains" organisiert. 
